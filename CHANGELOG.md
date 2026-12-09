@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fixed Topic study form clearing the note and minutes immediately after submission. Submitted values now remain visible; saved sessions remain in History.
+
 ## 2026-12-09
 
 - Added Topic learning levels L0–L4 and Topic study sessions while retaining Chapter study sessions.
