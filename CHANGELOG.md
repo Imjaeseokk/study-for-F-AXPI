@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Fixed Topic study form clearing the note and minutes immediately after submission. Submitted values now remain visible; saved sessions remain in History.
+- Refined system typography, controls, track selection, and monochrome icon navigation for light and dark themes.
 
 ## 2026-12-09
 
