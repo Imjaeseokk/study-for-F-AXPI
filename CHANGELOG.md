@@ -1,0 +1,7 @@
+# Changelog
+
+## 2026-12-09
+
+- Added Topic learning levels L0–L4 and Topic study sessions while retaining Chapter study sessions.
+- Added V2 storage validation and migration, visible focus navigation, mobile statistics layout, and automated integrity checks.
+- Data compatibility: V1 completed Topic flags reset on first migration or V1 backup import by owner request. Historical logs, drafts, and theme remain; the original V1 LocalStorage key remains available for recovery. V2 backups preserve current completion flags.

@@ -1,18 +1,19 @@
-# AI Engineering Study Log
+# Engineering Study Log
 
-정적 HTML/CSS/JS 학습 관리 페이지. 별도 패키지 설치 불필요.
+개인 기술 학습 커리큘럼과 학습 이력을 관리하는 정적 웹 앱입니다. 별도 패키지 설치는 필요하지 않습니다.
 
-## 실행
+## 실행과 배포
 
-이 디렉터리에서 `python -m http.server 8000` 실행 후 http://localhost:8000 접속.
-GitHub Pages는 index.html, style.css, app.js, curriculum.js를 배포 루트에 넣고 Pages를 활성화합니다. 홈서버는 동일 파일을 정적 웹 루트에 복사합니다.
+이 디렉터리에서 `python -m http.server 8000` 실행 후 `http://localhost:8000`에 접속합니다. GitHub Pages는 Repository 루트에서 배포하면 됩니다. 모든 앱 자산은 상대 경로를 사용합니다.
 
-## 기록
+## 학습 기록
 
-체크 상태, 학습 기록, 메모, 테마는 localStorage에 저장됩니다. 기기/브라우저/주소 간 자동 동기화는 없습니다. JSON 백업을 주기적으로 내려받고 다른 기기에서 복원하세요. 복원은 기존 기록을 교체합니다. 공개 Pages에는 회사 내부 코드나 기밀 정보를 포함하지 마세요.
+Topic 완료, L0–L4 현재 수준, Topic 또는 Chapter 학습 세션, Chapter 임시 메모, 테마를 브라우저 LocalStorage에 저장합니다. 기기나 브라우저 간 자동 동기화는 없습니다. JSON 백업을 정기적으로 내려받으세요. 복원은 현재 기록을 교체합니다.
 
-## 편집
+기존 V1 기록을 처음 읽거나 V1 JSON 백업을 복원하면 **기존 완료 Topic은 미완료로 초기화**됩니다. 과거 학습 이력과 Chapter 메모는 유지됩니다. 기존 `ai-engineering-study-v1` LocalStorage 값은 삭제하지 않습니다. 새 V2 백업은 완료 상태도 보존합니다.
 
-curriculum.js의 parts / chapters / topics / resources를 수정합니다. 기존 학습 이력을 유지하려면 topic 및 chapter ID를 변경하지 마세요. 리소스의 가격 및 자격증 운영 상태는 제공 기관에서 확인하세요.
+## 콘텐츠 수정과 검증
 
-디자인은 imjaeseokk.github.io의 문서 중심 레이아웃과 번호형 목록, 테마 전환을 참고한 독립 구현입니다. 원본 CSS를 복제하지 않았습니다. JS 구문 및 데이터 참조 검사 완료. 브라우저 실행 검사는 실행 환경의 접근 제한으로 완료하지 못했습니다.
+`curriculum.js`의 Part, Chapter, Topic, Resource ID와 기존 내용을 함부로 변경하지 마세요. `node --test`와 `node --check app.js`로 저장 Migration 및 콘텐츠 참조를 점검할 수 있습니다. 개인 메모와 백업 파일, 회사 내부 정보는 공개 저장소에 Commit하지 마세요.
+
+설계와 다음 작업은 `docs/ARCHITECTURE.md`, `docs/ROADMAP.md`를 참고하세요.
